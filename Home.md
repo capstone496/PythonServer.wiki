@@ -1,5 +1,10 @@
 Welcome to the PythonServer wiki!
 
+## Hosting Server on AWS EC2
+Currently our "production" server script is running from the following IP: `18.224.75.47:7000`.
+
+If you wish to test with the server on EC2, please do not hesitate to contact [@katjhuang](https://github.com/katjhuang) and I'll shoot up the server for you. 
+
 ## Flask Server Usage
 
 0. Clone the repo: `git clone https://github.com/capstone496/PythonServer.git`
